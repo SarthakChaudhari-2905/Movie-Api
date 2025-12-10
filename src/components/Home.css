@@ -1,0 +1,64 @@
+.home-container {
+  padding: 40px;
+  background: #000;
+  min-height: 100vh;
+}
+
+.heading {
+  color: #fff;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 32px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: scale(1.04);
+  background: rgba(255,255,255,0.1);
+}
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.pagination button {
+  padding: 12px 25px;
+  background: #8e44ad;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.pagination button:hover {
+  background: #a760c2;
+}
+
+.pagination button:disabled {
+  background: #555;
+  cursor: not-allowed;
+}

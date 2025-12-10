@@ -1,0 +1,32 @@
+.form-container {
+  background: #000;
+  min-height: 100vh;
+  color: #fff;
+  padding: 40px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  color: #fff;
+  background: rgba(255,255,255,0.12);
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  padding: 12px;
+  background: #8e44ad;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
